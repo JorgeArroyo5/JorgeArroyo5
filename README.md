@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Jorge Iván Arroyo
+# Hi there! 👋 I'm Jorge Arroyo
 
 🎓 Electronics Engineering student | 💻 Embedded Systems & Software Development Enthusiast
 
